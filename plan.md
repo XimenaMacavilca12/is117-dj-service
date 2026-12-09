@@ -109,11 +109,11 @@ Fill in the names and GitHub usernames with the actual group members before subm
 
 | Work area | Owner (name + GitHub username) | Different reviewer | Deliverable |
 | --- | --- | --- | --- |
-| Design and content | [Add teammate] | [Add different teammate] | Page layout, package wording, visual choices, and mobile layout notes |
-| HTML and navigation | [Add teammate] | [Add different teammate] | Home, Packages, Quote Request, and Confirmation page structure and links |
-| CSS and responsive design | [Add teammate] | [Add different teammate] | Consistent styling, readable type, and phone layout |
-| JavaScript and form behavior | [Add teammate] | [Add different teammate] | Validation, demo localStorage behavior, confirmation, and clear-data option |
-| Testing and documentation | [Add teammate] | [Add different teammate] | Test checklist, peer feedback notes, and README/project record updates |
+| Design and content | [Michelle ] | [Ximena] | Page layout, package wording, visual choices, and mobile layout notes |
+| HTML and navigation | [Michelle] | [Ximena] | Home, Packages, Quote Request, and Confirmation page structure and links |
+| CSS and responsive design | [Ximena] | [Michelle] | Consistent styling, readable type, and phone layout |
+| JavaScript and form behavior | [Ximena] | [Michelle] | Validation, demo localStorage behavior, confirmation, and clear-data option |
+| Testing and documentation | [Ximena] | [Michelle] | Test checklist, peer feedback notes, and README/project record updates |
 
 Everyone should review the complete visitor flow, not only their own assigned part. Record each person's actual contribution and GitHub username in the shared project record.
 
