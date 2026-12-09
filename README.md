@@ -12,7 +12,7 @@ IS117 team project exploring how birthday party planners request a DJ quote onli
 
 Compare three sites that help customers request DJ quotes. Record the source links and dates, compare two ways to present the service and two possible customers, and explain how an observation led to a proposed feature. Record the assumption, how to test it, and the peer feedback issue.
 
-- **Research record** — Add the link here.
+- [**Part 1 — Research record**](research.md)
 - **Peer feedback issue** — Add the link here.
 
 ### 2. Plan
