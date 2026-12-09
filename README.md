@@ -19,7 +19,7 @@ Compare three sites that help customers request DJ quotes. Record the source lin
 
 Map how a birthday party planner will request a DJ quote. Record the proposed pages, form fields, team responsibilities, and decisions that depend on research or peer feedback.
 
-- **Project plan** — Add the link here.
+- [**Part 2 — Project plan**](plan.md)
 
 ### 3. Build
 
