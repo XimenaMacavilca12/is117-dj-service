@@ -24,6 +24,7 @@ function showConfirmation(request) {
     ["Event date", request.date],
     ["Location", request.location],
     ["Approximate length", request.duration],
+    ["Estimated budget", request.budget || "Not provided"],
     ["Optional services", request.services?.join(", ") || "None selected"]
   ];
   rows.forEach(([label, value]) => {
@@ -60,7 +61,8 @@ form.addEventListener("submit", (event) => {
     email: String(data.get("email")).trim(),
     date: String(data.get("date")),
     location: String(data.get("location")).trim(),
-    duration: String(data.get("duration"))
+    duration: String(data.get("duration")),
+    budget: String(data.get("budget") || "")
   };
 
   if (Object.values(request).some((value) => !value)) {
