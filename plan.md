@@ -120,22 +120,47 @@ Everyone should review the complete visitor flow, not only their own assigned pa
 ## Review 4 — AI-assisted feedback and improvement
 
 **Reviewer:** ChatGPT (AI-assisted reviewer; instructor-approved).  
-**Review scope:** Part 2 plan and the repository source files. This is not represented as a human usability test.
+**Review scope:** Part 2 plan, Version B quote page, and repository source files. This is an AI-assisted source review, not a human usability test.
 
-**Customer task:** Imagine planning a birthday party. Find what may affect a DJ quote, open the quote form, enter fictional demo information, submit it, and explain what the confirmation means.
+**Customer task:** Imagine planning a birthday party. Find what may affect a DJ quote, review what the sample package includes, open the quote form, enter fictional demo information, submit it, and explain what the confirmation means.
 
-**Feedback received:**
-- The repository needed a working homepage and clear paths to the quote form.
-- Pricing factors should be explained close to the request form.
-- The form needed clear required-field validation and a notice that it is a local classroom demo.
-- A confirmation should explain that the request was saved only in the browser, was not sent to a DJ, and does not confirm a booking.
-- The project record must distinguish AI review from a live test with a person.
+### Feedback and team decision
 
-**Decision:** We accepted the recommendations to create a responsive prototype, make the quote action easy to find, explain event-length/location/extras as possible quote factors, validate required fields, and show a clear local-only confirmation. We deferred package prices, specific package inclusions, reviews, availability, and performance media because those details and permissions have not been confirmed. We declined to report a planned or AI-assisted review as a human test.
+The review identified that visitors should understand the sample package and the factors that can affect a quote before they complete the form. It also identified a need to make optional extras clearer and avoid suggesting that selecting an extra confirms its availability or price.
 
-**Meaningful change made:** Added `index.html`, `styles.css`, and `script.js`. The prototype now has a prominent quote-request path, pricing-factor information, a form with required fields and browser validation, a confirmation state, local browser storage for demo fields only, and a clear-demo-request action. The form warns visitors to use fictional information and not to submit private details.
+**Accepted:** Put the sample package and quote factors before the form; explain that event length, location/venue setup, and requested extras can affect the final quote; clarify that optional extras are only requests for discussion; and state that the DJ must confirm services, pricing, and availability.
 
-**AI retry / source review:** After the change, the same customer task was checked against the new source files. The code includes the path from the homepage to the form, the required form fields, the confirmation state, the local-only storage notice, and the clear action. This is a source-code review only; the website was not browser-tested by a person, and no human retry result or task-success rate is claimed. A browser-based test should still be completed before treating usability as verified.
+**Deferred:** A live price calculator or estimated price range is not being added yet. The team has not supplied an approved base price, included service duration, or prices for optional extras. Adding invented figures could mislead visitors. If the team later agrees to use fictional classroom-demo prices, they must be clearly labeled as examples and not actual DJ rates.
+
+**Not claimed:** No human outside-team test or human retry is reported in this section. The AI review does not count as a human usability test.
+
+### Meaningful change made
+
+Updated Version B, `quick-quote.html`, to make the quote process clearer:
+
+- Moved the sample package and “what affects your quote” details above the quote form, so visitors can review the information before entering event details.
+- Clarified that the sample package includes DJ service for the agreed event time and sound equipment.
+- Explained that lighting may be discussed as an optional extra rather than promising it is included.
+- Removed any implication that a fixed package price is available. The page explains that the final quote depends on event length, location/venue setup, and requested extras, and must be confirmed by the DJ.
+- Added helper text explaining that selecting optional services only tells the DJ what the visitor wants to ask about; it does not confirm availability or pricing.
+- Kept the form's privacy and classroom-demo wording: visitors should use fictional information, and submitting the form does not create a real booking or send a request to a DJ.
+
+**Code change:** Commit [`cf270ae`](https://github.com/XimenaMacavilca12/is117-dj-service/commit/cf270ae6ea9728fe18eda09fa2fa53cecd57f9ae) updates `quick-quote.html` on the `main` branch.
+
+### Review result and retry status
+
+After the change, the same customer task was checked again against the updated source. The source confirms that the package details and quote factors appear before the form, optional extras have a clearer explanation, and the page does not present an unverified price as a real quote.
+
+This was a **source-code review only**. It does not establish that a person completed the task in a browser. A human reviewer still needs to retry the same task without coaching. Record that person's name or team, date, where they hesitated, whether they completed the task, and what they understood. Do not fill in a result until the test actually happens.
+
+### Issue tracking and remaining work
+
+- **Feedback and improvement issue:** [Issue #1 — Review 4 feedback and improvement](https://github.com/XimenaMacavilca12/is117-dj-service/issues/1). The implementation and source-review notes were added to the issue.
+- **Version B quote page:** [Open the Version B quote page](https://ximenamacavilca12.github.io/is117-dj-service/quick-quote.html).
+- **Source file:** [`quick-quote.html`](./quick-quote.html).
+- **Next step:** Ask an outside-team reviewer to repeat the customer task using the same prompt, without coaching, and add the actual result to Issue #1 and this project record.
+- **Pricing decision:** Ask the team whether it has real approved pricing information or wants clearly fictional sample prices for a classroom demonstration. Until that decision is made, the page should not calculate or display a price range.
+- **AI assistance:** ChatGPT helped review the page, recommend clearer quote wording, implement the source update, and draft this documentation. The team should inspect the changes and be able to explain them.
 
 ## Testing checklist
 
