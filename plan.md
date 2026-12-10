@@ -168,4 +168,4 @@ Record the result with a simple tally sheet (successful / attempted) and note wh
   
 - **Group members and contributions: Michelle & Ximena 
 
-One teammate should submit the assignment and paste the direct link to this Plan in the shared project record. Keep the repository, published site or prototype, and peer feedback accessible from that record.
+
