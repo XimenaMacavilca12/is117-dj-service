@@ -4,7 +4,9 @@ const confirmation = document.querySelector("#confirmation");
 const summary = document.querySelector("#request-summary");
 const clearButton = document.querySelector("#clear-request");
 const eventDate = document.querySelector("#event-date");
-const STORAGE_KEY = "good-times-dj-demo-request";
+const STORAGE_KEY = document.body.dataset.variant === "b"
+  ? "good-times-dj-demo-request-b"
+  : "good-times-dj-demo-request";
 
 if (eventDate) {
   const today = new Date();
