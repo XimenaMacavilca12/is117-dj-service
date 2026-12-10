@@ -9,3 +9,44 @@
 .quote-section:has(> .confirmation:not([hidden])) > .quote-intro {
   display: none;
 }
+
+/* Offset highlights make the rotation visible against the circular grooves. */
+.disc::before {
+  content: "";
+  position: absolute;
+  inset: 7%;
+  border-radius: 50%;
+  background: conic-gradient(from 35deg, transparent 0deg 25deg, #ffffff35 50deg, transparent 85deg 360deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .music-note {
+    animation: float-note 3.5s ease-in-out infinite;
+  }
+
+  .note-two {
+    animation-delay: -1.75s;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .disc {
+    animation: spin-record 3s linear infinite paused;
+  }
+
+  .disc-two {
+    animation-duration: 4s;
+  }
+
+  .hero-art:hover .disc {
+    animation-play-state: running;
+  }
+}
+
+@keyframes spin-record {
+  to { rotate: 1turn; }
+}
+
+@keyframes float-note {
+  50% { translate: 0 -14px; }
+}
