@@ -117,22 +117,25 @@ Fill in the names and GitHub usernames with the actual group members before subm
 
 Everyone should review the complete visitor flow, not only their own assigned part. Record each person's actual contribution and GitHub username in the shared project record.
 
-## Peer test and feedback plan
+## Review 4 — AI-assisted feedback and improvement
 
-**Peer feedback status:**Finding package information: The website should make the DJ packages easy to find from the homepage. A clear Packages section would help customers understand what services are available.
+**Reviewer:** ChatGPT (AI-assisted reviewer; instructor-approved).  
+**Review scope:** Part 2 plan and the repository source files. This is not represented as a human usability test.
 
-Understanding pricing: The plan explains that DJ pricing can depend on factors such as event length, venue size, and optional extras. Including this information near the packages would help customers understand why the final quote may vary.
+**Customer task:** Imagine planning a birthday party. Find what may affect a DJ quote, open the quote form, enter fictional demo information, submit it, and explain what the confirmation means.
 
-Requesting a quote: The proposed form includes useful fields such as name, email, event date, location, and event length. These details make the request understandable without asking for unnecessary personal information.
+**Feedback received:**
+- The repository needed a working homepage and clear paths to the quote form.
+- Pricing factors should be explained close to the request form.
+- The form needed clear required-field validation and a notice that it is a local classroom demo.
+- A confirmation should explain that the request was saved only in the browser, was not sent to a DJ, and does not confirm a booking.
+- The project record must distinguish AI review from a live test with a person.
 
-Suggestions for improvement: Add a clear Request a Quote button on the homepage and packages page. Also, include a confirmation message after the form is submitted so customers know their request was received.
+**Decision:** We accepted the recommendations to create a responsive prototype, make the quote action easy to find, explain event-length/location/extras as possible quote factors, validate required fields, and show a clear local-only confirmation. We deferred package prices, specific package inclusions, reviews, availability, and performance media because those details and permissions have not been confirmed. We declined to report a planned or AI-assisted review as a human test.
 
-1. Find the package details.
-2. Tell what is included and what is optional.
-3. Explain why the final price may depend on event details.
-4. Find the quote form through either route.
-5. Complete the form and understand the confirmation.
+**Meaningful change made:** Added `index.html`, `styles.css`, and `script.js`. The prototype now has a prominent quote-request path, pricing-factor information, a form with required fields and browser validation, a confirmation state, local browser storage for demo fields only, and a clear-demo-request action. The form warns visitors to use fictional information and not to submit private details.
 
+**AI retry / source review:** After the change, the same customer task was checked against the new source files. The code includes the path from the homepage to the form, the required form fields, the confirmation state, the local-only storage notice, and the clear action. This is a source-code review only; the website was not browser-tested by a person, and no human retry result or task-success rate is claimed. A browser-based test should still be completed before treating usability as verified.
 
 ## Testing checklist
 
@@ -160,11 +163,10 @@ Record the result with a simple tally sheet (successful / attempted) and note wh
 
 ## Submission record
 
-- **Plan:** This file — [plan.md](./plan.md)
+- **Plan:** [Part 2 — Project plan](./plan.md)
 - **Repository:** [IS117 DJ Service](https://github.com/XimenaMacavilca12/is117-dj-service)
-- **Published website:**  In development — the GitHub Pages link will be added once the website is published.
-- **Peer feedback/issue:** The website plan is easy to understand and has a clear purpose. I like that customers can either look at the DJ packages first or go straight to the quote request. The form includes useful information, such as the event date, location, and extra services. One suggestion would be to include a short example of what each package offers so customers can compare their options more easily.
-  
-- **Group members and contributions: Michelle & Ximena 
-
-
+- **Prototype source:** [index.html](./index.html) · [styles.css](./styles.css) · [script.js](./script.js)
+- **Published website:** Pending — the source files are committed, but GitHub Pages publication has not been verified.
+- **Review 4 feedback and improvement:** [Issue #1 — AI-assisted feedback and improvement](https://github.com/XimenaMacavilca12/is117-dj-service/issues/1)
+- **Group members:** Michelle and Ximena (confirm full names and GitHub usernames before submitting).
+- **Contributions:** Update this record with each person's actual work and the work they reviewed. Do not infer contributions from the planned responsibility table.
