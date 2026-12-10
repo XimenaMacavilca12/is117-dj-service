@@ -45,6 +45,7 @@ Both paths help the same birthday party planner request a quote. They lead to th
 - Event date
 - Event location or city (do not ask for a full home address in the prototype)
 - Approximate event length
+- Estimated budget range (optional; include a “not sure yet” choice)
 - Optional extras of interest (only list extras the team can actually describe)
 - Additional notes (optional; remind visitors not to include private or sensitive information)
 
@@ -128,9 +129,9 @@ Everyone should review the complete visitor flow, not only their own assigned pa
 
 The review identified that visitors should understand the sample package and the factors that can affect a quote before they complete the form. It also identified a need to make optional extras clearer and avoid suggesting that selecting an extra confirms its availability or price.
 
-**Accepted:** Put the sample package and quote factors before the form; explain that event length, location/venue setup, and requested extras can affect the final quote; clarify that optional extras are only requests for discussion; and state that the DJ must confirm services, pricing, and availability.
+**Accepted:** Put the sample package and quote factors before the form; explain that event length, location/venue setup, and requested extras can affect the final quote; clarify that optional extras are only requests for discussion; state that the DJ must confirm services, pricing, and availability; and add an optional budget-range field so visitors can share their expectations without treating the selection as a promised price.
 
-**Deferred:** A live price calculator or estimated price range is not being added yet. The team has not supplied an approved base price, included service duration, or prices for optional extras. Adding invented figures could mislead visitors. If the team later agrees to use fictional classroom-demo prices, they must be clearly labeled as examples and not actual DJ rates.
+**Deferred:** A live price calculator or estimated price range is not being added yet. The team has not supplied an approved base price, included service duration, or prices for optional extras. Adding invented figures could mislead visitors. The budget field is only collected as optional context; it does not calculate, change, or promise a quote. If the team later agrees to use fictional classroom-demo prices, they must be clearly labeled as examples and not actual DJ rates.
 
 **Not claimed:** No human outside-team test or human retry is reported in this section. The AI review does not count as a human usability test.
 
@@ -143,6 +144,9 @@ Updated Version B, `quick-quote.html`, to make the quote process clearer:
 - Explained that lighting may be discussed as an optional extra rather than promising it is included.
 - Removed any implication that a fixed package price is available. The page explains that the final quote depends on event length, location/venue setup, and requested extras, and must be confirmed by the DJ.
 - Added helper text explaining that selecting optional services only tells the DJ what the visitor wants to ask about; it does not confirm availability or pricing.
+- Added an optional estimated-budget dropdown with ranges (Under $300, $300–$500, $500–$750, $750–$1,000, $1,000+, and “I'm not sure yet”). Visitors can leave it blank.
+- Explained that the budget helps the DJ understand the visitor's expectations but does not guarantee a price or package.
+- Updated the demo confirmation summary to show the selected budget, or “Not provided” when the visitor leaves it blank.
 - Kept the form's privacy and classroom-demo wording: visitors should use fictional information, and submitting the form does not create a real booking or send a request to a DJ.
 
 **Code change:** Commit [`cf270ae`](https://github.com/XimenaMacavilca12/is117-dj-service/commit/cf270ae6ea9728fe18eda09fa2fa53cecd57f9ae) updates `quick-quote.html` on the `main` branch.
@@ -169,6 +173,7 @@ This was a **source-code review only**. It does not establish that a person comp
 - [ ] **Keyboard check:** Navigate links, buttons, and form fields using only the keyboard; confirm focus is visible and the form can be submitted without a mouse.
 - [ ] **Phone check:** Test the pages at a narrow/mobile width; confirm text, buttons, package information, and form fields fit and remain readable.
 - [ ] **Form check:** Test missing required fields, invalid email/date entries, a valid submission, reload behavior, and clearing the saved demo request.
+- [ ] **Budget field check:** Submit once with a budget range and once with the field blank; confirm the selected range or “Not provided” appears in the confirmation summary and does not produce a calculated price.
 - [ ] **Privacy check:** Confirm the prototype explains local demo storage, uses fictional test information, and does not ask for unnecessary private information.
 - [ ] **Link check:** Confirm all navigation links and both quote buttons lead to the correct pages or form.
 
