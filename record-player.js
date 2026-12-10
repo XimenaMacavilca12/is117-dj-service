@@ -52,11 +52,14 @@ sound.addEventListener("click", async () => {
   if (track) {
     pause();
     dragging = false;
-    await context.close();
     track = undefined;
+    sound.disabled = true;
+    await context.close();
+    sound.disabled = false;
     sound.textContent = "Enable record sound";
     return;
   }
+  sound.disabled = true;
   try {
     context = new AudioContext();
     await context.resume();
@@ -70,7 +73,9 @@ sound.addEventListener("click", async () => {
     sound.textContent = "Mute record";
     play();
   } catch {
-    sound.textContent = "Sound unavailable";
+    sound.textContent = "Retry record sound";
+  } finally {
+    sound.disabled = false;
   }
 });
 
