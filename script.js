@@ -23,7 +23,8 @@ function showConfirmation(request) {
     ["Name", request.name],
     ["Event date", request.date],
     ["Location", request.location],
-    ["Approximate length", request.duration]
+    ["Approximate length", request.duration],
+    ["Optional services", request.services?.join(", ") || "None selected"]
   ];
   rows.forEach(([label, value]) => {
     const line = document.createElement("p");
@@ -66,6 +67,8 @@ form.addEventListener("submit", (event) => {
     errorBox.textContent = "Please complete every required field.";
     return;
   }
+
+  request.services = data.getAll("services");
 
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(request));
