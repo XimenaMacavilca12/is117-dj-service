@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A classroom prototype for requesting a DJ quote for a birthday party.">
+  <title>Version B | Good Times DJ Co. | Request a Quote</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-variant="b">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Good Times DJ Co. home"><span class="brand-mark">♪</span> GOOD TIMES <span>DJ CO.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#details">What affects the quote?</a>
+      <a class="nav-cta" href="#quote">Request a quote</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">BIRTHDAY PARTIES • BIG MOMENTS • GOOD MUSIC</p>
+        <h1>Make room for<br><span>good times.</span></h1>
+        <p class="hero-text">Planning a birthday celebration? Tell us a little about your event and use this demo to see how a DJ quote request could work.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#quote">Request a quote <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#details">View sample package and pricing factors</a>
+        </div>
+        <p class="demo-tag">Class project prototype · Not a real booking service</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative music note illustration">
+        <div class="disc disc-one"></div><div class="disc disc-two"></div>
+        <span class="music-note note-one">♪</span><span class="music-note note-two">♫</span>
+        <div class="art-caption">YOUR PARTY.<br>YOUR SOUNDTRACK.</div>
+      </div>
+    </section>
+
+    <section class="quote-section" id="quote">
+      <div class="quote-intro">
+        <p class="eyebrow">LET'S GET THE PARTY STARTED</p>
+        <h2>Tell us about<br><span>your celebration.</span></h2>
+        <p>Use fictional information. Event length, location, and optional extras may affect the quote.</p>
+        <div class="privacy-card"><strong>Class demo only</strong><p>Your information stays in this browser for demonstration. It is not sent to a DJ, and submitting does not book an event. Please do not enter real contact details or private information.</p></div>
+      </div>
+      <form id="quote-form" class="quote-form" novalidate>
+        <div class="form-top"><span>QUOTE REQUEST</span><span>01 / 01</span></div>
+        <h3>Event information</h3>
+        <div class="field-grid">
+          <label class="field">Name <span>*</span><input name="name" autocomplete="off" required maxlength="60" placeholder="e.g. Alex"></label>
+          <label class="field">Email address <span>*</span><input name="email" type="email" autocomplete="off" required placeholder="alex@example.com"><small>Use a fictional email for class testing.</small></label>
+          <label class="field">Event date <span>*</span><input name="date" id="event-date" type="date" required></label>
+          <label class="field">Event location / city <span>*</span><input name="location" autocomplete="off" required maxlength="80" placeholder="e.g. Newark, NJ"><small>Please do not enter a full home address.</small></label>
+          <label class="field full-field">Approximate event length <span>*</span>
+            <select name="duration" required>
+              <option value="">Choose an estimate</option><option>1–2 hours</option><option>3–4 hours</option><option>5–6 hours</option><option>More than 6 hours</option><option>Not sure yet</option>
+            </select>
+          </label>
+          <label class="field full-field">Anything extra you would like to discuss? <textarea name="extras" rows="3" maxlength="500" placeholder="Share music preferences, announcements, or setup ideas."></textarea></label>
+          <label class="field full-field">Additional notes (optional) <textarea name="notes" rows="3" maxlength="500" placeholder="Anything else that would help explain your event?"></textarea><small>Please do not include private or sensitive information.</small></label>
+        </div>
+        <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+        <button class="button button-primary submit-button" type="submit">Submit demo request <span aria-hidden="true">↗</span></button>
+        <p class="required-note">* Required fields</p>
+      </form>
+
+      <section id="confirmation" class="confirmation" hidden tabindex="-1" aria-live="polite">
+        <div class="confirmation-icon" aria-hidden="true">✓</div>
+        <p class="eyebrow">DEMO REQUEST RECORDED</p>
+        <h2>You're all <span>set!</span></h2>
+        <p id="confirmation-message">Your demo request was saved in this browser.</p>
+        <div class="summary-card" id="request-summary"></div>
+        <p class="confirmation-note">This is only a classroom demonstration. Your request was not sent to a DJ, no price or availability has been confirmed, and no booking has been made.</p>
+        <div class="confirmation-actions"><a class="button button-primary" href="#home" id="home-link">Back to home</a><button class="button button-outline" type="button" id="clear-request">Clear demo request</button></div>
+      </section>
+    </section>
+    <section class="details-section section-wrap" id="details">
+      <div class="section-heading">
+        <p class="eyebrow">THE DETAILS MATTER</p>
+        <h2>What goes into<br><span>your quote?</span></h2>
+      </div>
+      <p class="section-intro">Every celebration is different. A final quote would depend on the details of your event, so sharing a little information helps the DJ understand what you need.</p>
+      <div class="factor-grid">
+        <article class="factor-card"><span class="factor-number">01</span><h3>Event length</h3><p>How many hours of music and DJ service are you planning?</p></article>
+        <article class="factor-card"><span class="factor-number">02</span><h3>Location & venue</h3><p>Where is the celebration? Venue setup and travel needs may matter.</p></article>
+        <article class="factor-card"><span class="factor-number">03</span><h3>Extra requests</h3><p>Share any special music, announcements, or setup ideas you want to discuss.</p></article>
+      </div>
+      <p class="note">Sample birthday package for this class demo: DJ time and sound equipment are included. Lighting is an optional extra. The DJ would confirm actual services, pricing, and availability.</p>
+    </section>
+
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home">♪ GOOD TIMES <span>DJ CO.</span></a><p>Student project prototype · No real quote requests are accepted.</p></footer>
+</body>
+</html>
