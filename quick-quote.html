@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A classroom prototype for requesting a DJ quote for a birthday party.">
   <title>Version B | Good Times DJ Co. | Request a Quote</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=quote-layout">
+  <script src="script.js?v=quote-services" defer></script>
 </head>
 <body data-variant="b">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -59,6 +59,17 @@
               <option value="">Choose an estimate</option><option>1–2 hours</option><option>3–4 hours</option><option>5–6 hours</option><option>More than 6 hours</option><option>Not sure yet</option>
             </select>
           </label>
+          <details class="full-field">
+            <summary>Optional services (demo)</summary>
+            <fieldset>
+              <legend>Select any add-ons you’d like to discuss</legend>
+              <div><label><input type="checkbox" name="services" value="Fog machine"> Fog machine</label></div>
+              <div><label><input type="checkbox" name="services" value="LED lights"> LED lights</label></div>
+              <div><label><input type="checkbox" name="services" value="LED robot performer"> LED robot performer</label></div>
+              <div><label><input type="checkbox" name="services" value="Photo booth"> Photo booth</label></div>
+              <div><label><input type="checkbox" name="services" value="Uplighting"> Uplighting</label></div>
+            </fieldset>
+          </details>
           <label class="field full-field">Anything extra you would like to discuss? <textarea name="extras" rows="3" maxlength="500" placeholder="Share music preferences, announcements, or setup ideas."></textarea></label>
           <label class="field full-field">Additional notes (optional) <textarea name="notes" rows="3" maxlength="500" placeholder="Anything else that would help explain your event?"></textarea><small>Please do not include private or sensitive information.</small></label>
         </div>
