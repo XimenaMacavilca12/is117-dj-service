@@ -135,6 +135,14 @@ The review identified that visitors should understand the sample package and the
 
 **Not claimed:** No human outside-team test or human retry is reported in this section. The AI review does not count as a human usability test.
 
+### Version B update summary
+
+[Version B](https://ximenamacavilca12.github.io/is117-dj-service/quick-quote.html) gives birthday party planners a direct route to the quote form and lets them review the sample DJ package first. We added an optional estimated-budget dropdown with an “I'm not sure yet” option. The demo confirmation shows the selected budget and restores it when the request is reopened in the same browser.
+
+We clarified what the sample package includes and why the final quote depends on the event length, location, venue setup, and selected extras. Customers can ask about add-ons such as fog machines, LED lights, and an LED robot performer. The DJ would confirm the final price and availability.
+
+Both versions also include the optional add-ons selector, demo customer login, and interactive record scratch.
+
 ### Meaningful change made
 
 Updated Version B, `quick-quote.html`, to make the quote process clearer:
