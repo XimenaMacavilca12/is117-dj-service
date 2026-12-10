@@ -163,8 +163,9 @@ Record the result with a simple tally sheet (successful / attempted) and note wh
 
 - **Plan:** This file — [plan.md](./plan.md)
 - **Repository:** [IS117 DJ Service](https://github.com/XimenaMacavilca12/is117-dj-service)
-- **Published website:** [Add the GitHub Pages URL after it is published]
-- **Peer feedback / issue:** [Add the real feedback record or GitHub issue link after the test]
-- **Group members and contributions:** [Add each member's name, GitHub username, and actual contribution]
+- **Published website:**  In development — the GitHub Pages link will be added once the website is published.
+- **Peer feedback/issue:** The website plan is easy to understand and has a clear purpose. I like that customers can either look at the DJ packages first or go straight to the quote request. The form includes useful information, such as the event date, location, and extra services. One suggestion would be to include a short example of what each package offers so customers can compare their options more easily.
+  
+- **Group members and contributions: Michelle & Ximena 
 
 One teammate should submit the assignment and paste the direct link to this Plan in the shared project record. Keep the repository, published site or prototype, and peer feedback accessible from that record.
