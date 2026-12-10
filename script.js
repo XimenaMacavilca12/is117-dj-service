@@ -34,6 +34,7 @@ function showConfirmation(request) {
     line.append(strong, document.createTextNode(value));
     summary.append(line);
   });
+  document.dispatchEvent(new CustomEvent("quote:confirmed", { detail: request }));
   confirmation.focus();
 }
 
@@ -65,12 +66,13 @@ form.addEventListener("submit", (event) => {
     budget: String(data.get("budget") || "")
   };
 
-  if (Object.values(request).some((value) => !value)) {
+  if (![request.name, request.email, request.date, request.location, request.duration].every(Boolean)) {
     errorBox.textContent = "Please complete every required field.";
     return;
   }
 
   request.services = data.getAll("services");
+  if (data.has("floorLayout")) request.floorLayout = JSON.parse(data.get("floorLayout") || "[]");
 
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(request));
