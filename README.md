@@ -25,8 +25,7 @@ Map how a birthday party planner will request a DJ quote. Record the proposed pa
 
 Build the DJ service website and check that a birthday party planner can complete the quote request flow.
 
-- **Prototype source:** [index.html](index.html) · [styles.css](styles.css) · [script.js](script.js)\n- **Published website:** Pending GitHub Pages publication/verification.
-- **Build evidence** — Add the relevant pull request or test notes here.
+- [**Part 3 — Build A/B**](build-ab.md)
 
 ### 4. Improve
 
