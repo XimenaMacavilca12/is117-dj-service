@@ -119,13 +119,13 @@ Everyone should review the complete visitor flow, not only their own assigned pa
 
 ## Peer test and feedback plan
 
-**Peer feedback status:** Not recorded yet. We will not claim that a peer test has happened until a real person has tried the prototype.
+**Peer feedback status:**Finding package information: The website should make the DJ packages easy to find from the homepage. A clear Packages section would help customers understand what services are available.
 
-Ask a classmate or another person who is not building the site to complete this task:
+Understanding pricing: The plan explains that DJ pricing can depend on factors such as event length, venue size, and optional extras. Including this information near the packages would help customers understand why the final quote may vary.
 
-> You are planning a birthday party. Find what the DJ package includes, explain what might affect the final price, and request a quote for a sample event date.
+Requesting a quote: The proposed form includes useful fields such as name, email, event date, location, and event length. These details make the request understandable without asking for unnecessary personal information.
 
-Ask the reviewer to explain the task back in their own words before or after trying it. Observe whether they can:
+Suggestions for improvement: Add a clear Request a Quote button on the homepage and packages page. Also, include a confirmation message after the form is submitted so customers know their request was received.
 
 1. Find the package details.
 2. Tell what is included and what is optional.
