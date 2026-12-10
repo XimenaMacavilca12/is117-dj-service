@@ -161,6 +161,12 @@ Record the result with a simple tally sheet (successful / attempted) and note wh
 - Complete and document a real peer test, then record the feedback decisions.
 - Check that GitHub Pages is enabled and add the published site URL to the shared project record after it is available.
 
+## AI assistance, setup, and remaining work
+
+- **AI assistance:** ChatGPT reviewed the project plan and repository, drafted the first version of the prototype HTML/CSS/JavaScript, and helped document the AI-assisted feedback and source review. The group should review the code, understand it, and make any changes needed before presenting it.
+- **Setup:** The three website files are in the repository root. The prototype is a static site and does not require a package install or build command. GitHub Pages still needs to be enabled for the `main` branch using the repository root as the publishing source.
+- **Remaining work:** Confirm actual package details and media permissions; verify the group members' full names and GitHub usernames; have the group test the site in a browser on desktop and mobile; complete a human repeat task test if required by the instructor; and verify the published Pages URL before submitting it as live.
+
 ## Submission record
 
 - **Plan:** [Part 2 — Project plan](./plan.md)
