@@ -4,3 +4,8 @@
 @media(max-width:800px){.site-header{padding:1rem 5vw;align-items:flex-start;flex-direction:column}.site-header nav{width:100%;justify-content:space-between;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:4rem 7vw;gap:2rem}.hero-art{height:290px;max-width:520px;width:100%;margin:auto}.section-wrap,.quote-section{padding:4rem 7vw}.quote-section{grid-template-columns:1fr;gap:2rem}.quote-intro{position:static}.factor-grid{grid-template-columns:1fr}.factor-card{min-height:0}.confirmation{grid-column:1}.footer-brand{white-space:nowrap}}
 @media(max-width:520px){.site-header nav a{font-size:.8rem}.nav-cta{padding:.45rem .7rem}.hero{padding-top:3.5rem}.hero-art{height:245px}.disc{width:185px;height:185px}.disc-two{width:140px;height:140px}.field-grid{grid-template-columns:1fr}.full-field{grid-column:auto}footer{align-items:flex-start;flex-direction:column;gap:.4rem}.hero-actions{align-items:flex-start;flex-direction:column}.section-wrap,.quote-section{padding:3.5rem 6vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* The saved-request view replaces the form and its introduction. */
+.quote-section:has(> .confirmation:not([hidden])) > .quote-intro {
+  display: none;
+}
