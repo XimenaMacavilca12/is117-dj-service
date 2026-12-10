@@ -7,7 +7,9 @@
   <title>Version A | Good Times DJ Co. | Request a Quote</title>
   <link rel="stylesheet" href="styles.css?v=record-motion">
   <script src="record-player.js?v=chopped-scratch" defer></script>
-  <script src="script.js?v=quote-services" defer></script>
+  <link rel="stylesheet" href="event-floor.css">
+  <script src="event-floor.js" defer></script>
+  <script src="script.js?v=event-floor" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -52,7 +54,7 @@
         <article class="factor-card"><span class="factor-number">02</span><h3>Location & venue</h3><p>Where is the celebration? Venue setup and travel needs may matter.</p></article>
         <article class="factor-card"><span class="factor-number">03</span><h3>Extra requests</h3><p>Share any special music, announcements, or setup ideas you want to discuss.</p></article>
       </div>
-      <p class="note">Sample birthday package for this class demo: DJ time and sound equipment are included. Lighting is an optional extra. The DJ would confirm actual services, pricing, and availability.</p>
+      <p class="note">Sample birthday package for this class demo: DJ time, a booth, two speakers, and one standing LED light bar are included. The DJ would confirm actual services, pricing, and availability.</p>
       <a class="button button-primary" href="#quote">Request a quote</a>
     </section>
 
@@ -62,6 +64,50 @@
         <h2>Tell us about<br><span>your celebration.</span></h2>
         <p>Use fictional information. Event length, location, and optional extras may affect the quote.</p>
         <div class="privacy-card"><strong>Class demo only</strong><p>Your information stays in this browser for demonstration. It is not sent to a DJ, and submitting does not book an event. Please do not enter real contact details or private information.</p></div>
+        <section class="floor-planner" aria-labelledby="floor-title">
+          <h3 id="floor-title">Design your event setup</h3>
+          <p><strong>Standard package</strong> · DJ, booth, two speakers, and one tripod LED light bar.</p>
+          <div class="event-floor"><svg class="event-stage" viewBox="0 0 480 180" role="img" aria-label="Standard setup with a suited DJ wearing headphones behind a booth, one speaker on each side, and a four-light LED tripod">
+  <rect x="8" y="8" width="464" height="166" rx="9" fill="#242034"/>
+  <path d="M0 174h480" stroke="#aa92ee" stroke-width="3"/>
+  <g stroke="#a29aba" stroke-width="3">
+    <rect x="54" y="74" width="53" height="82" rx="7" fill="#13111d"/>
+    <rect x="298" y="74" width="53" height="82" rx="7" fill="#13111d"/>
+  </g>
+  <g fill="#3c3456" stroke="#766696" stroke-width="2">
+    <circle cx="80" cy="98" r="8"/><circle cx="80" cy="131" r="15"/>
+    <circle cx="324" cy="98" r="8"/><circle cx="324" cy="131" r="15"/>
+  </g>
+  <path d="M174 116v-29q28-30 56 0v29" fill="#0f0d17" stroke="#afa5c4" stroke-width="3"/>
+  <path d="m190 76 12 27 12-27m-12 6v16" fill="#f7edf9" stroke="#f08da8" stroke-width="3"/>
+  <circle cx="202" cy="54" r="19" fill="#e3a88d"/>
+  <path d="M180 55v-6a22 22 0 0 1 44 0v6" fill="none" stroke="#e9dafa" stroke-width="4"/>
+  <path d="M180 52v11m44-11v11" stroke="#a887fa" stroke-width="8" stroke-linecap="round"/>
+  <path d="m178 86-20 19m69-19 20 19" stroke="#e3a88d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="127" y="107" width="150" height="56" rx="6" fill="#11101b" stroke="#a887fa" stroke-width="3"/>
+  <rect x="118" y="101" width="168" height="10" rx="4" fill="#a887fa"/>
+  <path d="M145 147h114" stroke="#e779b0" stroke-width="3"/>
+  <text x="202" y="135" text-anchor="middle" fill="#f1e6ff" font-size="14" font-weight="700">DJ BOOTH</text>
+  <g stroke="#c7c1d4" stroke-width="4" stroke-linecap="round">
+    <path d="M411 48v94m0-17-30 42m30-42 30 42m-30-42v42" fill="none"/>
+    <path d="M368 42h86"/>
+  </g>
+  <g stroke="#11101b" stroke-width="4">
+    <circle cx="377" cy="53" r="9" fill="#e4cf69"/><circle cx="399" cy="53" r="9" fill="#9a81ff"/>
+    <circle cx="423" cy="53" r="9" fill="#71e9ae"/><circle cx="445" cy="53" r="9" fill="#ff829e"/>
+  </g>
+</svg><div class="floor-addons"></div></div>
+          <p>Drag extras onto the floor, or check them to add or remove them. The DJ would confirm pricing and availability.</p>
+          <div class="floor-options">
+            <label class="floor-option" draggable="true" data-service="Fog machine"><input form="quote-form" type="checkbox" name="services" value="Fog machine" data-icon="🌫"> Fog machine</label>
+            <label class="floor-option" draggable="true" data-service="LED robot performer"><input form="quote-form" type="checkbox" name="services" value="LED robot performer" data-icon="🤖"> LED robot performer</label>
+            <label class="floor-option" draggable="true" data-service="Master of ceremonies"><input form="quote-form" type="checkbox" name="services" value="Master of ceremonies" data-icon="🎤"> Master of ceremonies</label>
+            <label class="floor-option" draggable="true" data-service="Photo booth"><input form="quote-form" type="checkbox" name="services" value="Photo booth" data-icon="📸"> Photo booth</label>
+            <label class="floor-option" draggable="true" data-service="Uplighting"><input form="quote-form" type="checkbox" name="services" value="Uplighting" data-icon="💡"> Uplighting</label>
+          </div>
+          <input form="quote-form" type="hidden" name="floorLayout">
+          <p class="floor-status" role="status"></p>
+        </section>
       </div>
       <form id="quote-form" class="quote-form" novalidate>
         <div class="form-top"><span>QUOTE REQUEST</span><span>01 / 01</span></div>
@@ -76,17 +122,6 @@
               <option value="">Choose an estimate</option><option>1–2 hours</option><option>3–4 hours</option><option>5–6 hours</option><option>More than 6 hours</option><option>Not sure yet</option>
             </select>
           </label>
-          <details class="full-field">
-            <summary>Optional services (demo)</summary>
-            <fieldset>
-              <legend>Select any add-ons you’d like to discuss</legend>
-              <div><label><input type="checkbox" name="services" value="Fog machine"> Fog machine</label></div>
-              <div><label><input type="checkbox" name="services" value="LED lights"> LED lights</label></div>
-              <div><label><input type="checkbox" name="services" value="LED robot performer"> LED robot performer</label></div>
-              <div><label><input type="checkbox" name="services" value="Photo booth"> Photo booth</label></div>
-              <div><label><input type="checkbox" name="services" value="Uplighting"> Uplighting</label></div>
-            </fieldset>
-          </details>
           <label class="field full-field">Anything extra you would like to discuss? <textarea name="extras" rows="3" maxlength="500" placeholder="Share music preferences, announcements, or setup ideas."></textarea></label>
           <label class="field full-field">Additional notes (optional) <textarea name="notes" rows="3" maxlength="500" placeholder="Anything else that would help explain your event?"></textarea><small>Please do not include private or sensitive information.</small></label>
         </div>
