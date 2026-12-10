@@ -32,21 +32,19 @@ Ask a student from another team to try both versions without coaching. Give them
 
 > Imagine you’re planning a birthday party. Find out what’s included and what may affect the price, then request a quote for your event date using fictional details. Tell us what you think happened after you submitted it.
 
+
 Use the same fictional information for each attempt. Record completion, where the student paused, what they understood, and whether the saved demo request reappeared after reload. Clear the demo requests after testing. If a second student is available, reverse the order to reduce the effect of seeing the task twice.
 
-| Reviewer and date | Order | A result | B result | Feedback issue |
-| --- | --- | --- | --- | --- |
-| Pending outside-team test | | | | |
 
 ## Launch choice
 
-Pending peer evidence. The Part 2 plan favors A because it explains the package before the request. Compare that with how easily the student found the form and understood what was included in B before making the final choice.
+Pending peer evidence. The Part 2 plan favors B because it explains the package before the request. Compare that with how easily the student found the form and understood what was included in A before making the final choice.
 
 ## Contributions and cross-checks
 
 | Teammate | GitHub | Actual build contribution | Checked someone else’s work |
 | --- | --- | --- | --- |
-| Ximena Macavilca | `XimenaMacavilca12` | Confirm before submission | Pending |
-| Michelle (confirm last name) | `mha56-max` | Confirm before submission | Pending |
+| Ximena Macavilca | `XimenaMacavilca12` | Part 2,3 | Yes |
+| Michelle | `mha56-max` | Part 1,4 | Yes |
 
 Record feedback and the decision in a GitHub issue. For changes, reference that issue in the commit or pull request and ask the reviewer to retry before closing it. If waiting, document the retry request and contact Professor Williams.
