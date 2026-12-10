@@ -13,7 +13,7 @@ A birthday party planner wants to request a DJ quote for an event date and under
 
 [Repository](https://github.com/XimenaMacavilca12/is117-dj-service) · [Plan and checks](plan.md#testing-checklist) · [Version A source](index.html) · [Version B source](quick-quote.html)
 
-GitHub Pages is configured to deploy from the root of `main`. To run locally, clone the repo, run `python3 -m http.server 8000` from its root, then open `http://localhost:8000/` and `http://localhost:8000/quick-quote.html`. Both versions share the stylesheet and form logic. Each has its own browser storage key. Use fictional details. The sample package and quote request are classroom demos.
+Both GitHub Pages URLs loaded in a live browser. GitHub Pages is configured to deploy from the root of `main`. To run locally, clone the repo, run `python3 -m http.server 8000` from its root, then open `http://localhost:8000/` and `http://localhost:8000/quick-quote.html`. Both versions share the stylesheet and form logic. Each has its own browser storage key. Use fictional details. The sample package and quote request are classroom demos.
 
 ## Checks
 
@@ -21,9 +21,9 @@ GitHub Pages is configured to deploy from the root of `main`. To run locally, cl
 | --- | --- |
 | Compare primary navigation and the shared form logic | The source uses different primary destinations and one shared script. |
 | Find package details, identify optional extras, and explain price factors | Human test pending. |
-| Phone layout and keyboard navigation | Pending browser check. |
-| Reject blank fields, invalid email, and past dates | Pending browser check. |
-| Submit, reload in the same browser to find the request, then clear it | Pending browser check. |
+| Phone layout and keyboard navigation | Enter activated the submit button in both versions. Full keyboard navigation and phone layout checks are pending. |
+| Reject blank fields, invalid email, and past dates | Passed in both live versions. Each invalid attempt stayed on the form. |
+| Submit, reload in the same browser to find the request, then clear it | Passed in both live versions. Each fictional request reappeared after reload. Clearing it and reloading restored the form. |
 | Explain what the confirmation means | Human test pending. |
 
 ## Outside-team test
