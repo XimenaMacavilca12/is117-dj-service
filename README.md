@@ -30,4 +30,6 @@ Build the DJ service website and check that a birthday party planner can complet
 
 Record the feedback, what the team decided, and why. Link any changes and record what the reviewer found when they tried again.
 
-- [**AI-assisted feedback, decisions, and improvement record**](https://github.com/XimenaMacavilca12/is117-dj-service/issues/1)\n- [**Review 4 plan and retry notes**](plan.md#review-4--ai-assisted-feedback-and-improvement) - [**Review 4 feedback issue**](https://github.com/XimenaMacavilca12/is117-dj-service/issues/1)
+- [Version B update summary](plan.md#version-b-update-summary)
+- [Review 4 plan and retry notes](plan.md#review-4--ai-assisted-feedback-and-improvement)
+- [Review 4 feedback issue](https://github.com/XimenaMacavilca12/is117-dj-service/issues/1)
