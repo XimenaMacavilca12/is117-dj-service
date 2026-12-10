@@ -133,7 +133,6 @@ Ask the reviewer to explain the task back in their own words before or after try
 4. Find the quote form through either route.
 5. Complete the form and understand the confirmation.
 
-Record the reviewer's feedback in the shared project record or a GitHub issue. For each comment, decide whether to **fix now**, **investigate**, **save for later**, or **decline**, and explain why. If feedback becomes a GitHub issue, reference the issue number in the related commit or pull request. Ask the reviewer to retry the task after a fix before closing the issue. If the team cannot resolve feedback before the deadline, record what is waiting and contact Professor Williams as directed.
 
 ## Testing checklist
 
