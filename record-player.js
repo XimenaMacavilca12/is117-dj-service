@@ -2,7 +2,9 @@ const deck = document.querySelector(".hero-art");
 const sound = document.querySelector("#deck-sound");
 let context;
 let track;
+let scratchSample;
 let backward;
+let scratchPosition = 0.045;
 let output;
 let player;
 let startedAt;
@@ -54,6 +56,29 @@ function pause() {
   player = undefined;
 }
 
+function makeScratchSample() {
+  const sample = context.createBuffer(1, Math.round(context.sampleRate * 0.32), context.sampleRate);
+  const data = sample.getChannelData(0);
+  const harmonics = Array.from({ length: 24 }, (_, index) => {
+    const harmonic = index + 1;
+    const frequency = 125 * harmonic;
+    const resonance = (center, width) => Math.exp(-0.5 * ((frequency - center) / width) ** 2);
+    return (resonance(780, 170) + 0.65 * resonance(1240, 210)
+      + 0.28 * resonance(2550, 280)) / Math.sqrt(harmonic);
+  });
+
+  for (let frame = 0; frame < data.length; frame++) {
+    const t = frame / context.sampleRate;
+    const phase = 2 * Math.PI * (128 * t - 22 * t * t);
+    const voice = harmonics.reduce((sum, gain, index) => (
+      sum + gain * Math.sin(phase * (index + 1))
+    ), 0);
+    const envelope = Math.min(1, t / 0.012, (sample.duration - t) / 0.035);
+    data[frame] = Math.tanh(voice * 0.8) * envelope;
+  }
+  return sample;
+}
+
 function prepareAudio() {
   if (context) return;
   context = new AudioContext();
@@ -61,8 +86,9 @@ function prepareAudio() {
   output.gain.value = 0.42;
   output.connect(context.destination);
   track = makeTrack();
-  backward = context.createBuffer(1, track.length, track.sampleRate);
-  backward.copyToChannel(track.getChannelData(0).slice().reverse(), 0);
+  scratchSample = makeScratchSample();
+  backward = context.createBuffer(1, scratchSample.length, scratchSample.sampleRate);
+  backward.copyToChannel(scratchSample.getChannelData(0).slice().reverse(), 0);
 
   filter = context.createBiquadFilter();
   filter.type = "bandpass";
@@ -128,6 +154,8 @@ deck.addEventListener("pointerdown", async (event) => {
     dragging = true;
     lastX = event.clientX;
     lastMove = event.timeStamp;
+    scratchPosition = 0.045;
+    nextScratch = 0;
     deck.setPointerCapture(event.pointerId);
     await ready;
   } catch {
@@ -145,27 +173,26 @@ deck.addEventListener("pointermove", (event) => {
   const speed = Math.min(3.2, 0.28 + Math.abs(delta) / elapsed * 1.6);
   lastX = event.clientX;
   lastMove = event.timeStamp;
-  nextScratch = now + 0.025;
-  position = ((position + delta * 0.003) % track.duration + track.duration) % track.duration;
+  nextScratch = now + 0.045;
+  scratchPosition = Math.max(0.012, Math.min(0.28, scratchPosition + delta * 0.0028));
 
   const grain = context.createBufferSource();
   const texture = context.createBufferSource();
   const envelope = context.createGain();
-  grain.buffer = delta > 0 ? track : backward;
-  grain.loop = true;
+  grain.buffer = delta > 0 ? scratchSample : backward;
   grain.playbackRate.value = speed;
   texture.buffer = vinyl;
   texture.playbackRate.value = Math.max(0.6, speed);
   envelope.gain.setValueAtTime(0, now);
-  envelope.gain.linearRampToValueAtTime(0.35, now + 0.005);
-  envelope.gain.exponentialRampToValueAtTime(0.001, now + 0.064);
+  envelope.gain.linearRampToValueAtTime(0.8, now + 0.003);
+  envelope.gain.exponentialRampToValueAtTime(0.001, now + 0.04);
   grain.connect(envelope);
   texture.connect(envelope);
   envelope.connect(filter);
-  grain.start(now, delta > 0 ? position : (track.duration - position) % track.duration);
+  grain.start(now, delta > 0 ? scratchPosition : scratchSample.duration - scratchPosition);
   texture.start(now);
-  grain.stop(now + 0.065);
-  texture.stop(now + 0.065);
+  grain.stop(now + 0.044);
+  texture.stop(now + 0.044);
 });
 
 deck.addEventListener("lostpointercapture", () => {
